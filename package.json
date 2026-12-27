@@ -1,6 +1,8 @@
 {
   "name": "austria-atmosphe.re",
   "version": "0.0.1",
+  "private": true,
+  "description": "Website for Austria Atmosphere",
   "homepage": "https://austria-atmosphe.re/",
   "bugs": {
     "url": "https://github.com/trueberryless/austria-atmosphe.re/issues"
